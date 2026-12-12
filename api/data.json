@@ -401,16 +401,6 @@
       "comment": ""
     },
     {
-      "id": "627d02b48b871538fb797a0e",
-      "name": "65795 Hattersheim am Main - Reitanlage Georg Weitzel",
-      "city": "Hattersheim am Main",
-      "postcode": "65795",
-      "street": "Flörßheimer Str. 62 62",
-      "lat": 50.03609,
-      "lng": 8.46538,
-      "comment": ""
-    },
-    {
       "id": "63f7162a986c7892acb4513f",
       "name": "68165 Mannheim - Reiter-Verein Mannheim e.V.",
       "city": "Mannheim",
@@ -511,5 +501,5 @@
       "comment": ""
     }
   ],
-  "updated": "2026-12-11T05:00:01.159Z"
+  "updated": "2026-12-12T05:00:01.086Z"
 }
