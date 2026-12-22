@@ -11,16 +11,6 @@
       "comment": "Privatfahrzeuge sind bitte auf dem Parkplatz schräg gegenüber, Grenzstraße 32, abzustellen."
     },
     {
-      "id": "67bdf322908585dbbf33e0dd",
-      "name": "04316 Leipzig - SCHUHKNECHT GmbH",
-      "city": "Leipzig",
-      "postcode": "04316",
-      "street": "An der Hebemärchte 10",
-      "lat": 51.3236031,
-      "lng": 12.495414,
-      "comment": ""
-    },
-    {
       "id": "69ca209ac532bc8e5f9fba67",
       "name": "08060 Zwickau - Pferdezucht & Sportpferde Tobias Kunze",
       "city": "Zwickau",
@@ -251,16 +241,6 @@
       "comment": ""
     },
     {
-      "id": "69c39af457d7cabbd085f9b2",
-      "name": "32457 Porta Westfalica - Engemann & Vieregge Sportpferde",
-      "city": "Porta Westfalica",
-      "postcode": "32457",
-      "street": "Mahrstraße 6",
-      "lat": 52.18754,
-      "lng": 8.97083,
-      "comment": ""
-    },
-    {
       "id": "6662eb3f336a73387ebe297a",
       "name": "33106 Paderborn - Gut Ringelsbruch",
       "city": "Paderborn",
@@ -338,16 +318,6 @@
       "street": "Grünstraße 119B",
       "lat": 50.83950549999999,
       "lng": 6.285467799999999,
-      "comment": ""
-    },
-    {
-      "id": "6995ae3a23d2b03af2696956",
-      "name": "53501 Grafschaft Birresdorf - Gut Bentgerhof - Bentgerhof 1",
-      "city": "Grafschaft",
-      "postcode": "53501",
-      "street": "Berkumer Straße 100",
-      "lat": 50.5930791,
-      "lng": 7.1426196,
       "comment": ""
     },
     {
@@ -501,5 +471,5 @@
       "comment": ""
     }
   ],
-  "updated": "2026-12-21T05:00:00.880Z"
+  "updated": "2026-12-22T05:00:01.966Z"
 }
