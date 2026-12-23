@@ -291,16 +291,6 @@
       "comment": ""
     },
     {
-      "id": "65f9a03fb2e32b5ec87ff96a",
-      "name": "49124 Georgsmarienhütte - Rittergut Osthoff",
-      "city": "Georgsmarienhütte",
-      "postcode": "49124",
-      "street": "Rittergut Osthoff  3a",
-      "lat": 52.22155,
-      "lng": 8.05629,
-      "comment": ""
-    },
-    {
       "id": "69ba6562558e044712280fd6",
       "name": "49439 Steinfeld (Oldenburg) - Pferdeklinik Mühlen",
       "city": "Steinfeld (Oldenburg)",
@@ -471,5 +461,5 @@
       "comment": ""
     }
   ],
-  "updated": "2026-12-22T05:00:01.966Z"
+  "updated": "2026-12-23T05:00:01.402Z"
 }
